@@ -51,23 +51,19 @@ The loss function combines image reconstruction error with KL divergence to enco
 
 ## Results
 
-The initial model run produced the following results:
+The final model run produced the following results:
 
 | Metric | Result |
 |---|---:|
-| Initial training loss | 122.7425 |
-| Final training loss | 106.3932 |
-| Final validation loss | 106.8171 |
-| Test reconstruction MSE | 0.013477 |
+| Initial training loss | 172.0009 |
+| Final training loss | 106.8208 |
+| Final validation loss | 107.1262 |
+| Test reconstruction MSE | 0.013959 |
 | Generated samples | 25 |
 
-Training and validation losses decreased over the 10 epochs, indicating that the model learned to represent patterns in the handwritten digit images.
+Training loss decreased over the 10 epochs. The KL divergence component leveled off near 25 while reconstruction loss continued to decrease, suggesting that improvements became more gradual during later epochs.
 
-The generated images demonstrated recognizable digit shapes and variation in handwriting styles. Some samples were less clear, with overlapping or ambiguous strokes.
-
-For example, Sample 12 resembled a handwritten 2, while Sample 18 contained overlapping strokes that made it difficult to identify a single digit.
-
-These results illustrate both the model's ability to generate new digit-like images and its limitations in producing consistently recognizable outputs.
+The generated images demonstrated recognizable digit shapes and variation in handwriting styles. However, some samples were blurry or ambiguous. Sample 12 resembled a handwritten 2, while Sample 18 contained overlapping strokes that made it difficult to identify a single digit.
 
 ## Repository Contents
 
